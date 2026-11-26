@@ -1,0 +1,21 @@
+{
+  "posts": {
+    "createPost": {
+      "userId": 1,
+      "title": "SDET Preparation",
+      "body": "Learning API automation using REST Assured"
+    },
+    "updatePost": {
+      "id": 1,
+      "userId": 1,
+      "title": "Updated SDET Preparation",
+      "body": "Learning API automation with reusable frameworks"
+    },
+    "patchPost": {
+      "body": "Updated body using PATCH"
+    }
+  },
+  "users": {
+    "validUserId": 1
+  }
+}
